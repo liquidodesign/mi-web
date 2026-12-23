@@ -381,6 +381,68 @@
   .pill-p, .tv-bar, .tv-pill, .sr-form, .msg.u, .rc { border-radius:0; }
   .tv-bar, .tv-pill { height:54px; }
   @media (max-width:700px) { .mf { padding:56px 16px 24px; } .deps { gap:6px 18px; } .logo { letter-spacing:.4em; } }
+  .sr-opts { display:flex; flex-wrap:wrap; gap:8px 22px; padding:14px 0 6px; font:400 10px Arial, Helvetica, sans-serif; letter-spacing:.14em; text-transform:uppercase; }
+  .sr-opts button, .sr-opts a { background:none; border:0; padding:0; color:#fff; font:inherit; letter-spacing:inherit; text-transform:inherit; opacity:.6; text-decoration:underline; text-underline-offset:4px; cursor:pointer; }
+  .sr-opts button.on, .sr-opts a:hover { opacity:1; }
+  .sr-nbp { border:1px solid rgba(255,255,255,.25); padding:14px; margin:8px 0; }
+  .sr-nbp[hidden] { display:none; }
+  .sr-nbp p { font:400 12px/1.5 Arial, Helvetica, sans-serif; opacity:.75; margin-bottom:10px; }
+  .sr-nbp textarea { width:100%; height:130px; background:transparent; color:#fff; border:1px solid rgba(255,255,255,.3); padding:10px; font:13px Arial, Helvetica, sans-serif; margin-bottom:10px; }
+  .sr-nbp button { background:#fff; color:#000; border:0; padding:8px 16px; font:400 12px Arial, Helvetica, sans-serif; cursor:pointer; }
+  .sr-status { min-height:20px; padding:2px 0 8px; font:400 12px Arial, Helvetica, sans-serif; opacity:.7; letter-spacing:.06em; }
+  .grid { gap:0 2px; grid-auto-rows:2px; grid-auto-flow:row dense; }
+  .item { align-self:start; }
+
+  .vs { display:none; }
+  body.vs-on { background:#fff; color:#000; }
+  body.vs-on #hero, body.vs-on #mf, body.vs-on #fbar, body.vs-on #grid { display:none !important; }
+  body.vs-on .hd, html[data-theme] body.vs-on .hd { background:#fff !important; color:#000 !important; -webkit-backdrop-filter:none !important; backdrop-filter:none !important; }
+  body.vs-on .views { display:none; }
+  body.vs-on .logo { font:700 14px/1 Arial, Helvetica, sans-serif; letter-spacing:.04em; }
+  body.vs-on .nav button { text-transform:none; letter-spacing:0; font-size:13px; opacity:1; }
+  body.vs-on .nav button.on { font-weight:700; border-bottom-color:#000; }
+  body.vs-on .pill-p, html[data-theme] body.vs-on .pill-p { background:none !important; color:#000 !important; padding:0 6px; height:auto; font:400 13px Arial, Helvetica, sans-serif; }
+  body.vs-on .pill-p .av { display:none; }
+  body.vs-on .pill-p::before { content:"★ "; }
+  body.vs-on .vs { display:block; background:#fff; color:#000; font-family:Arial, Helvetica, sans-serif; padding:calc(56px + env(safe-area-inset-top, 0px) + 24px) 24px 90px; min-height:100vh; }
+  .vs-bar { display:flex; justify-content:space-between; align-items:baseline; gap:24px; margin-bottom:22px; font:400 13px Arial, Helvetica, sans-serif; }
+  .vs-filters { display:flex; flex-wrap:wrap; gap:4px 20px; }
+  .vs-filters button { background:none; border:0; padding:0; color:#000; font:400 13px Arial, Helvetica, sans-serif; cursor:pointer; }
+  .vs-filters button.on { font-weight:700; }
+  .vs-filters button:hover { text-decoration:underline; }
+  .vs-n { white-space:nowrap; }
+  .vs-h { display:flex; justify-content:space-between; align-items:baseline; margin:64px 0 16px; }
+  .vs-h h2 { font:700 20px/1 Arial, Helvetica, sans-serif; margin:0; }
+  .vs-h button { background:none; border:0; padding:0; color:#000; font:400 12px Arial, Helvetica, sans-serif; cursor:pointer; }
+  .vs-h button:hover { text-decoration:underline; }
+  .vdeck { font:400 12px/1.4 Arial, Helvetica, sans-serif; margin:0 0 5px; }
+  .vs-grid { display:grid; grid-template-columns:repeat(12, 1fr); gap:30px 8px; align-items:start; }
+  .vi { min-width:0; }
+  .vi.s3 { grid-column:span 3; } .vi.s4 { grid-column:span 4; } .vi.s5 { grid-column:span 5; }
+  .vi.s6 { grid-column:span 6; } .vi.s7 { grid-column:span 7; } .vi.s8 { grid-column:span 8; }
+  .vm { position:relative; display:block; background:#000; overflow:hidden; cursor:pointer; outline:none; }
+  .vm img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .vm iframe { position:absolute; inset:0; width:100%; height:100%; border:0; background:#000; }
+  .vm .vp { position:absolute; left:50%; top:50%; width:0; height:0; margin:-14px 0 0 -9px; border-left:26px solid #fff; border-top:14px solid transparent; border-bottom:14px solid transparent; opacity:0; transition:opacity .2s ease; pointer-events:none; }
+  .vm:hover .vp, .vm:focus-visible .vp { opacity:1; }
+  .vm.playing .vp { display:none; }
+  .vt { padding-top:8px; }
+  .vl { display:block; font:700 11px/1.2 Arial, Helvetica, sans-serif; margin-bottom:4px; }
+  .vi h3 { font:700 clamp(15px, 1.55vw, 22px)/1.12 Arial, Helvetica, sans-serif; margin:0 0 5px; cursor:pointer; }
+  .vi h3:hover { text-decoration:underline; }
+  .vmeta { font:400 11px/1.35 Arial, Helvetica, sans-serif; }
+  .vig ul { list-style:none; margin:0; padding:0; }
+  .vig li { font:400 12px/1.4 Arial, Helvetica, sans-serif; padding:3px 0; }
+  .vig li a { font-weight:700; color:#000; text-decoration:none; }
+  .vig li a:hover { text-decoration:underline; }
+  @media (max-width:700px) {
+    body.vs-on .vs { padding-left:16px; padding-right:16px; }
+    .vs-bar { flex-direction:column; gap:8px; }
+    .vi.s3, .vi.s4 { grid-column:span 6; }
+    .vi.s5, .vi.s6, .vi.s7, .vi.s8 { grid-column:span 12; }
+    .vs-grid { gap:24px 8px; }
+    body.vs-on .logo { display:none; }
+  }
   .seg { display:flex; align-items:center; gap:0; }
   .seg span { font:12px Arial, Helvetica, sans-serif; color:#fff; background:rgba(0,0,0,.7); border:1px solid #777; border-right:0; padding:6px 8px; }
   .seg button { border-left:0 !important; min-width:30px; }
@@ -401,15 +463,18 @@
 </head>
 <body>
 <header class="hd" id="hd">
-  <div class="hd-l"><button id="menu" class="ic" type="button" aria-label="Menú" data-ic="menu"></button><nav class="nav"><button id="nav-d" class="on" type="button">Discover</button><button id="nav-t" type="button">TV Mode</button></nav></div>
+  <div class="hd-l"><button id="menu" class="ic" type="button" aria-label="Menú" data-ic="menu"></button><nav class="nav"><button id="nav-d" class="on" type="button">Discover</button><button id="nav-t" type="button">TV Mode</button><button id="nav-v" type="button">VSNNR</button></nav></div>
   <div class="logo">VISION<span>NAIRE</span></div>
   <div class="hd-r"><div class="views" id="cols"><button type="button" data-n="2">2</button><button type="button" data-n="3">3</button><button type="button" data-n="6">6</button></div><button id="search" class="ic" type="button" aria-label="Buscar con IA" data-ic="search"></button><button id="prof" class="pill-p" type="button" aria-label="Perfil"><span class="av" id="av">I</span><span id="pcount">0</span></button></div>
 </header>
 <div id="profmenu" class="pmenu"><div class="pm-h"><span class="av big" id="av2">I</span><span id="pname">Invitado</span></div><button id="pm-fav" class="pm" type="button">★ Mis favoritos</button><button id="pm-ged" class="pm" type="button">Gestor de vídeos</button><button id="pm-bak" class="pm" type="button">Copia de seguridad</button></div>
 <div id="sr" class="sr" aria-hidden="true">
   <div class="sr-in">
-    <div class="sr-top"><span>Buscar con IA</span><div class="srv" id="sr-cols"><button type="button" data-n="2">2</button><button type="button" data-n="4">4</button></div><button id="sr-x" class="ic" type="button" aria-label="Cerrar" data-ic="close"></button></div>
+    <div class="sr-top"><span>Hablar con el archivo</span><div class="srv" id="sr-cols"><button type="button" data-n="2">2</button><button type="button" data-n="4">4</button></div><button id="sr-x" class="ic" type="button" aria-label="Cerrar" data-ic="close"></button></div>
+    <div class="sr-opts"><button id="sr-speak" type="button"></button><button id="sr-conv" type="button"></button><button id="sr-nb" type="button"></button><a id="sr-nblink" href="https://notebook.google.com/notebook/0528cfc5-a906-4a00-be64-e0caf40d7c7e" target="_blank" rel="noopener">Abrir cuaderno ↗</a></div>
+    <div id="sr-nbp" class="sr-nbp" hidden><p>Google no permite conectar un cuaderno de NotebookLM con una página web. Copia aquí el texto de tus fuentes, resúmenes o notas del cuaderno: el asistente las usará junto con los vídeos de Visionnaire para responderte.</p><textarea id="sr-nbt" placeholder="Pega aquí el contenido de tu cuaderno…"></textarea><button id="sr-nbs" type="button">Guardar notas</button></div>
     <div id="sr-chat" class="sr-chat"></div>
+    <div id="sr-status" class="sr-status"></div>
     <div class="sr-form"><input id="sr-q" placeholder="Escribe o pulsa el micrófono…" autocomplete="off"><button id="sr-mic" class="ic" type="button" aria-label="Voz" data-ic="mic"></button><button id="sr-go" class="ic" type="button" aria-label="Enviar" data-ic="send"></button></div>
   </div>
 </div>
@@ -418,6 +483,7 @@
 <section class="mf" id="mf"><p>Archivo de vídeo de moda y cultura visual ordenado por un sistema de números: cada departamento clasifica un tipo de pieza. Pulsa un número para filtrar.</p><div class="deps" id="deps"></div></section>
 <div id="fbar" class="fbar" hidden></div>
 <main class="grid" id="grid"></main>
+<main class="vs" id="vs"></main>
 
 <aside id="pf" class="pf" aria-hidden="true">
   <div class="pf-top"><span id="pf-title"></span><button id="pf-close" class="b" type="button">Cerrar ✕</button></div>
@@ -543,12 +609,16 @@ DEFAULTS.forEach(function (d) { var b = BAKED[d[1]]; if (b) { d[7] = b.t; d[10] 
 var TOP = [["y", "0yZkPQChcZU", "Intelligent Eyewear NYC Pop Up", "", "Gentle Monster presenta en Nueva York el evento de vista previa de Intelligent Eyewear junto a Google y Samsung, con reservas en EE. UU. y Corea. Algunos elementos reinterpretan la obra de Jean Jacques Balzac.", "Colaboran: Google, Samsung;Obra reinterpretada: Jean Jacques Balzac", "Marca: Gentle Monster;Tipo: Evento;Temática: Gafas inteligentes, Arte;Lugar: Nueva York"], ["v", "1117737054", "Zara Home | Le Doyenné", "", "Story 03 con James Henry en Le Doyenné, un restaurante en un granero restaurado del sur de París; el chef australiano une sostenibilidad, comunidad y artesanía con un menú de temporada.", "Protagonista: James Henry;Etiqueta: Emir Eralp", "Marca: Zara Home, Le Doyenné;Tipo: Serie documental;Temática: Gastronomía, Sostenibilidad;Lugar: París"], ["v", "1114831916", "Gucci FW 25 – Awkward Moments", "", "Campaña otoño-invierno 2025 de Gucci, «Awkward Moments», dirigida por Lisa Rovner.", "Dirección: Lisa Rovner;DOP: Yorick Le Saux;Dirección de arte: Riccardo Zanola;Estilismo: Suzanne Coller;Montaje: Francesco Roma;Color: Jamie Noble (Studio RM)", "Marca: Gucci;Tipo: Campaña;Temática: Otoño-invierno 2025"], ["v", "1225993480", "Dior & A24 by Aidan Zamiri", "", "Cortometraje de Dior con A24 dirigido por Aidan Zamiri, con etiqueta de JW Anderson.", "Dirección: Aidan Zamiri;Etiquetas: JW Anderson, A24", "Marca: Dior, A24;Tipo: Cortometraje;Temática: Cine, Moda"], ["v", "1065432297", "BYREDO Blanche", "", "Campaña de la fragancia Blanche de Byredo, rodada en Kodak, con Imre van Opstal y Heather Kemesky.", "Dirección: Julien Pujol;DOP: Malgorzata Rabczuk;Talentos: Imre van Opstal, Heather Kemesky;Fotografía: Matthew Tammaro;Diseño de set: Olivia Aine;Estilismo: Ondine Azoulay;AC: Pablo Rasmussen;Maquillaje: @canakoxx;Peluquería: @yann_turchi;Manicura: @alexfeller;Producción: Counsel", "Marca: Byredo;Tipo: Campaña de fragancia;Temática: Perfume;Formato: Kodak"], ["v", "1243348537", "AMBUSH x UGG Featuring Yuki Chiba", "", "Pieza narrativa de Ambush x Ugg con Yuki Chiba; las etiquetas citan a Xavier Tera.", "Protagonista: Yuki Chiba;Etiqueta: Xavier Tera", "Marca: Ambush, Ugg;Tipo: Corto narrativo;Temática: Calzado"], ["v", "1209539062", "WALLPAPER* MAG x FORMAFANTASMA", "", "Formafantasma crea para los Wallpaper* Design Awards 2026 un trofeo de papel plano que cada premiado monta por sí mismo, «celebratorio, alegre y deliberadamente simple», a partir de referencias como Ore Streams, Maison Matisse, Giacomo Balla y Bruno Munari, en tres piezas de papel Gmund Colors Matt.", "Diseño: Formafantasma (Andrea Trimarchi, Simone Farresin);Etiqueta: Nicolo Bassetto", "Marca: Wallpaper* Magazine;Tipo: Entrevista;Temática: Diseño, Papel, Premios"], ["v", "1245328457", "Jordan Hemingway – Miu Miu 26 Campaign", "", "Campaña SS26 de Miu Miu, «on cloud nine», con Olivia Rodrigo y dirección de Jordan Hemingway.", "Dirección: Jordan Hemingway;DOP: Christopher Blauvelt;Productora: GE Projects;Dirección creativa: Miuccia Prada;Dirección de arte: Christopher Simmonds;Fotografía: Jamie Hawkesworth;Estilismo: Lotta Volkova;Protagonista: Olivia Rodrigo", "Marca: Miu Miu;Tipo: Campaña;Temática: Primavera-verano 2026"], ["y", "kl0BSfdhJ80", "Loli Bahia Is More Than Fashion’s French Muse", "", "Models.com sigue a la modelo Loli Bahia por París (la librería Ofr., la sede de Adidas y su valla sobre el Sena) en un retrato dirigido por Montgomery White.", "Dirección: Montgomery White;Entrevista: Irene Ojo-Felix;Editor jefe: Stephan Moskovic;Ayudante de cámara: Barnabé White;Postproducción: Constant Fernandez;Color: Lou Lorigné", "Marca: Models.com;Tipo: Entrevista documental;Temática: Modelaje, Saint Laurent;Lugar: París"], ["y", "yhmXt6cJXk8", "Anne Imhof: House of Swans | Tai Kwun Contemporary", "", "Vídeo de la exposición «House of Swans» de Anne Imhof en Tai Kwun Contemporary, Hong Kong (del 25.9.2026 al 3.1.2027).", "Artista: Anne Imhof;Institución: Tai Kwun Contemporary", "Marca: Tai Kwun Contemporary;Tipo: Exposición;Temática: Arte contemporáneo, Instalación;Lugar: Hong Kong"], ["y", "iEgVE_6-vSY", "Prada Film Fund Trailer", "", "Tráiler del Fondo de Cine de la Fondazione Prada (1,5 millones de euros para largometrajes en desarrollo, producción y posproducción), rodado en Kodak 16 mm con Arri SR3, Arri Ultra Prime y Optex 8 mm.", "Dirección: Michele Formica;Dirección de arte: Chiara Adele Ruozzo;DOP: Alessandro Ressia;Producción: Goofy Studio;Montaje: Enrico Abbattista, Fabio Ricchiuti;Música: Francesco Piro", "Marca: Prada, Fondazione Prada;Tipo: Tráiler;Temática: Cine, Fondo de cine;Formato: Kodak 16 mm"], ["v", "1235513001", "ON Running – Seriously Tested (Director’s Cut)", "", "Director’s cut de una película para ON que su director no había compartido hasta ahora, rodada el verano anterior.", "Dirección: Felix Aaron;DOP: Hugo Carlier;Producción: It Takes Time;EP: Jan Hellerung;Montaje: Michael Weicker;Color: @herebobo;Estilismo: Peninah Amanda;Diseño de set: Studio Britz", "Marca: ON;Tipo: Película de campaña;Temática: Running, Deporte"]];
 var TOPIDS = {};
 TOP.slice().reverse().forEach(function (m) { TOPIDS[m[1]] = 1; DEFAULTS.unshift([m[0], m[1], m[2], m[3], m[4], m[5], m[6], undefined, ""]); });
+var TOP2 = [["v", "1147632704", "Mono A", "", "Película de Mono dirigida por Julius Preusser y Jonathan Langendorf para Studio Draußen.", "Dirección: Julius Preusser, Jonathan Langendorf;Color: Mikey Pehanich;Producción: Studio Draußen", "Marca: Mono;Tipo: Película de marca;Temática: Hogar"], ["v", "890056894", "If I Am Not What You See", "", "Película sobre identidad y participación para los Austrian Fashion Awards 2023, rodada en 16 mm.", "Guion y dirección: Manuel Haring;DOP: Moritz Uthe;EP: Matthias Papst;Casting: Kyra Sophie Wilhelmseder;Estilismo: Johanna Bouvier;Productora: Ella Bella Guggenbichler;Peluquería: Hanna Stantejsky;Maquillaje: Parnia Sarraf;Color: Julien von Schultzendorff;Montaje: Manuel Haring;Diseño de sonido: Christoph Ertl;Consultor de guion: Hieronymus Kloss;Gaffer: Oskar Ott;Diseño de set: Alexandros Girginer;Agencia: 979 Studio;Encargo: Austrian Fashion Association;Protagonistas: Sasha, Yvan, Hamdi, Luna", "Marca: Austrian Fashion Awards;Tipo: Cortometraje;Temática: Identidad, Retrato;Lugar: Viena;Formato: Kodak 16 mm"], ["v", "1061172940", "MM Jewelry SS25", "", "Campaña de MM Jewelry SS25, rodada en 16 mm Kodak.", "Dirección: Manuel Haring;Montaje: Manuel Haring;Dirección creativa: 979 Studio;Talentos: @looooooooolu, @meyron_;HMU: @nil__makeup;Estilismo: @lauramagritzer;Estudio: IYKYK;Laboratorio: Cinegrell", "Marca: MM Jewelry;Tipo: Campaña;Temática: Joyería;Formato: Kodak 16 mm"], ["v", "1003576955", "979 Studio × Birkenstock (Tokio)", "", "Pieza de 979 Studio para Birkenstock con Manuel Haring como fotógrafo y director, rodada en 16 mm.", "Agencia y dirección creativa: 979 Studio;Fotografía y dirección: Manuel Haring;Casting: Pina Marlene;Producción: Polly Production;Talentos: Kieu My, Brian, Yosuke;DOP: Jonas Kleinalstede;Estilismo: Paul Maximilian;Peluquería y maquillaje: Tobias Sagner;1st Assistant y luz: Max Zimmermann;Sonido: Nils Ettwein;Montaje: Dave Nivison;Postproducción: Nikko Hunt;Laboratorio: Cinegrell Berlín", "Marca: Birkenstock;Tipo: Campaña;Temática: Calzado;Lugar: Tokio;Formato: Kodak 16 mm"], ["v", "1235359450", "Camper – Paris Opéra Store", "", "Película de la tienda Camper de la Ópera de París, rodada en Milán y París en 2026.", "Dirección: Jaime Venegas;Productora: CAP;Productores: Emma Patús, Andrea Menassé;Arquitectos: Piovenefabi;Diseño de set: Lucia Cavalieri;1st AC (Milán): Giacomo Garampelli;1st AC (París): Ambre Derouet;Montaje: Joan Colomer;Color: Alberto Rodriguez;VFX: Leandro Vázquez", "Marca: Camper;Tipo: Película de tienda;Temática: Arquitectura, Tiendas;Lugar: París, Milán"], ["v", "1158378540", "The LOEWE Flamenco clutch Woven", "", "Técnicas tradicionales de cestería transforman el clutch Flamenco en un bolso tejido a mano en napa de dos tonos, con cierre fruncido y cordones anudados.", "Dirección: Jaime Venegas;Diseño de set: Cito Ballesta, Aida Salan;Gaffer: Claudio Oca;1st AC: Irene de Anta;Música y diseño de sonido: Figaro", "Marca: Loewe;Tipo: Película de producto;Temática: Artesanía, Cestería, Bolso;Lugar: Madrid"], ["v", "1255120939", "Mango Home – Crafted Stories: Mepra", "", "Película de Mango Home sobre la cubertería de Mepra, rodada en Lumezzane y Barcelona.", "Dirección creativa: Aroa Puente;Dirección: Jaime Venegas;DOP: Jorge Rico;Producción: Txetxu García;1st AC: Pau Ollé;2nd AC (Italia): Elisabetta Lazzerini;2nd AC (España): Silvia Esser;Gaffer: Pau Ramírez;Diseño de set: Cable Studio;Fotografía fija: Claudia Maurino;Montaje: Raquel Torinos;SFX: Manuel Anós;Color: Lluís", "Marca: Mango Home, Mepra;Tipo: Película de marca;Temática: Cubertería, Industria, Artesanía;Lugar: Lumezzane, Barcelona"], ["v", "1071806306", "Savoir faire – Jil Sander Fragrances Olfactory Series 1", "", "Película de las fragancias Jil Sander Olfactory Series 1, de Lucie y Luke Meier, rodada en Kodak 16 mm (7219 y 7213).", "Dirección: Rosa Lisa Di Natale;DOP: Mario Kim;Dirección creativa: Lucie Meier, Luke Meier;Estudio creativo: Buero Paris;Producción: Hamlet;EP: Marie Archambeaud;Montaje: Gao B. Chen;Color: John Lowe;Música y diseño de sonido: Adam Asnan", "Marca: Jil Sander;Tipo: Película de fragancia;Temática: Perfume, Proceso, Atelier;Formato: Kodak 16 mm"], ["y", "ut4DNFAkpAI", "ALAÏA — LES OBJETS", "", "Para Design Miami 2026, Alaïa presenta una colaboración con el diseñador Brett Robinson (BG Robinson): taburetes, sofás y una mesa de centro en aluminio fundido integrados en la boutique, algunos de los cuales pasarán al interior permanente de la boutique de Miami.", "Vídeo: Irie Calkins;Diseño: Brett Robinson", "Marca: Alaïa;Tipo: Entrevista;Temática: Mobiliario, Aluminio fundido, Design Miami;Lugar: Miami"], ["y", "g-t4mr_lGKY", "Music collection (Zara Home)", "", "Una casa para escuchar con Crystal Murray, cantante parisina que mueve su voz entre soul, jazz, R&B y house.", "Protagonista: Crystal Murray", "Marca: Zara Home;Tipo: Película musical;Temática: Música, Hogar;Lugar: París"], ["v", "1229702541", "The Things We Keep (残してきたもの)", "", "Película sobre Shozo y las cosas a las que se aferra, rodada en el circuito de Nikko (Utsunomiya): un retrato a través de los coches que guarda en su patio.", "Dirección: Brandon J. Chen;Dirección creativa: Yam Wang;Productores: Enzo Piquet, Tsubasa Takada;DOP: Gwendal Peron;1st AC: Valentin Pereira;Montaje: Zoê Mountain;Color: Sam Howells;Casa de color: Ethos Studio;Música y diseño de sonido: Sam Bower", "Marca: Playground Studios;Tipo: Cortometraje documental;Temática: Coches, Drift, Memoria;Lugar: Japón"], ["y", "RfADK8ulf5U", "Fabien Baron on How He Changed Fashion Imagery and What Comes Next", "", "Models.com entrevista a Fabien Baron sobre su legado, la evolución de la imagen de moda y su obra personal.", "Dirección y montaje: Will Pippin;Entrevistador: Stephan Moskovic;Introducción: Irene Ojo-Felix;DOP: Anyelo Troya;1st AC: Liliet Reyes", "Marca: Models.com;Tipo: Entrevista;Temática: Dirección de arte, Imagen de moda"], ["v", "1250054393", "AGON_Trailer", "", "Tráiler de AGON, de Giulio Bertelli, seleccionada en la sección SIC del Festival de Venecia 2025 y en New Directors/New Films 2026 del MoMA; sigue a tres atletas de tiro, esgrima y judo en los ficticios Juegos Ludoj de 2024. En streaming en Mubi.", "Dirección: Giulio Bertelli;DOP: Mauro Chiarello;Montaje: Tommaso Gallone", "Marca: Mubi;Tipo: Tráiler;Temática: Cine, Deporte, Documental"], ["v", "1250266611", "SIMUERO", "", "«From Someone Who Cares»: en un mundo donde todo se envía al instante, algunas cosas todavía hay que escribirlas despacio, a mano.", "Dirección: Alba Fredenand, Enrique Villaluenga;DOP: Enrique Villaluenga;Producción: Annex;Jefa de producción: @asoriamateu;Productora: @sophmcdonaldd;1AC: @adria.alcala;2AC: @carmen.dv;Estilismo: @tesrosmeri;Maquillaje: @hanna_liepkova;Diseño de set: @marioserruiz;Casting: @blowmodels, @rebecascouting;Montaje: @el_gao;Gráficos: @eloimontenegro.info, @saraboschin.exe;Color: @mariohace.elcolor;Diseño de sonido: @delawhere_", "Marca: Simuero;Tipo: Cortometraje;Temática: Carta, Escritura"], ["v", "1246258680", "ROA x C.P. COMPANY Campaign", "", "Una exploración de la memoria y de la sensación de recordar.", "Dirección: Bax Bunni;Protagonistas: Lorenzo Gioielli, Jan Louis;DOP: Bruno Raciti;Producción ejecutiva: Elia, Nicolò Basetto;Dirección de arte: @ripdora_, Rafael Wolanowski;1st AC: Davide Scalenghe;Sonido: Gothic Future;Música y mezcla: C.O.S.A. Studio, @missing__ear;Guion: @fe__________m;Color: @herebobo;Maquillaje: Flavia Cela", "Marca: ROA, C.P. Company;Tipo: Campaña;Temática: Memoria, Montaña"], ["y", "SKs_n4eo0kQ", "RIMOWA Design Prize 2027 – Meet the Jurors", "", "Presentación del jurado de la quinta edición del RIMOWA Design Prize 2027, que abre en diciembre.", "Jurado: Sabine Marcelis, Andrea Trimarchi, Simone Farresin, Faye Toogood, Carl Pei, Lissa Carmona, Philippe Starck, Dong Gong", "Marca: Rimowa;Tipo: Presentación de jurado;Temática: Diseño, Premio"], ["v", "910503731", "MASSIMO DUTTI – 24H WITH HELENA OLMEDO", "", "Un día con Helena Olmedo para Massimo Dutti.", "Dirección: Enrique Villaluenga, Alba Fredenand", "Marca: Massimo Dutti;Tipo: Entrevista narrativa;Temática: Retrato"], ["y", "_FCzPrj4EZ4", "Prada Index | A New Cultural Guide", "", "Prada Index es una guía cultural sobre las actividades de Prada, Fondazione Prada y Luna Rossa; su primer número reúne casi 400 páginas de entrevistas, obras, fotografías y ensayos de 2026.", "Directores: Miuccia Prada, Lorenzo Bertelli;Director de proyecto: Michael Rock;Editora jefe: India Ennenga;Diseño: Ming Hsun Yu, Matteo Guarnaccia;Director creativo: Sung Joong Kim;Estrategia: Margot Weller, Coco Tin, Molly Ono;Investigación iconográfica: María Elisa Le Donne;Impresión: Nava Press", "Marca: Prada, Fondazione Prada;Tipo: Presentación editorial;Temática: Cultura, Libro"], ["y", "Sk6g8t2vQFs", "Gentle Monster Intelligent Eyewear Campaign with Joaquin Phoenix", "", "Primera campaña de gafas inteligentes de Gentle Monster, dirigida por Jonathan Glazer con Joaquin Phoenix: un viajante se registra en un hotel y, al caer la noche, un resplandor rojo recorre el pasillo y lo arrastra a una espiral inesperada. Rodada en Praga.", "Dirección: Jonathan Glazer;Protagonista: Joaquin Phoenix;DOP: Robbie Ryan;Diseño de producción: Chris Oddy;Vestuario: Kate Forbes;Música: Mica Levi;Montaje: Sam Jones;Color: Gareth Bishop;Sonido y mezcla: Johnnie Burn;VFX: One of Us;EP: John Nguyen;Productor: Jim Wilson;Productor de línea: Jacob Swan Hyam;1st AD: Julian Richards;Estilismo de Joaquin Phoenix: Ryan Hastings;Maquillaje y peluquería: Andrea McDonald;Traje de monstruo: Kate McConnell;Casting: Madla Zachariášová;Servicio de producción: Unit+Sofa;Productora de montaje: The Quarry;Postproducción de imagen: Dirty Looks;Consultor creativo: Tom Debenham;Reparto: Henry Boateng, Elijah Mayindu, Alex Banks, Cédric Hammar, Josef Vondra, Albert Zachariáš, Tagir Machmudov", "Marca: Gentle Monster;Tipo: Campaña (cortometraje);Temática: Tecnología, Cine, Sueño, Hotel;Lugar: Praga"], ["y", "OtI59r5DMNE", "Balmain Women’s Pre-Spring 2027 by Antonin Tron", "", "Colección Pre-Spring 2027 de Balmain, de Antonin Tron: glamour cinematográfico de Hollywood y cultura libre de California, con una paleta que va de la luz dorada de la mañana de Los Ángeles al negro de medianoche.", "Dirección creativa: Antonin Tron;Dirección artística: see see see studio;Fotografía: Stef Mitchell;Dirección de vídeo: Johan Leroux;Estilismo: Agata Belcen;Casting: Julia Lange;Maquillaje: Leah Darcy;Peluquería: Tiago Goya;Modelos: Isabella Marie Emmack, Ella Rattigan, Lara Menendez Da Silva Santos;Producción: White Dot Productions, Pink Production", "Marca: Balmain;Tipo: Campaña;Temática: California, Hollywood, Pre-spring 2027"], ["y", "tCb6K-wK0tQ", "Into The Process N.10", "", "Zara Woman cuenta las historias tras el desarrollo de prototipos de sus prendas: cuatro trajes (cuatro chaquetas y cuatro pantalones) creados bajo un proceso meticuloso guiado por experiencia, precisión y creatividad.", "Protagonistas: Laura Ponte, Jessica Miller, Angela Reynolds, Ella Rattigan", "Marca: Zara Woman;Tipo: Serie documental;Temática: Proceso, Sastrería"], ["y", "6NPVt7tCHmQ", "Decoding Art in the Digital Era | Co-Creation with Machines", "", "Episodio 4 de «Decoding Art in the Digital Era» (Art Basel y UBS) sobre cómo los artistas incorporan la inteligencia artificial y las máquinas al proceso creativo, con Holly Herndon y Mat Dryhurst, Sougwen Chung, John Gerrard, Shumon Basar, Chris Lyons, Alejandro Cartagena, Jack Thomas Taylor y Eli Scheinman.", "Productora y editora sénior: Alicia Reuter;Asistente editorial: Lama Yaghi;Marca y creatividad: Jeanne-Salomé Rochat;Producción: Seeing Things;Montaje y animaciones: John Gatapia;Animaciones: Ryle Newo Torres;Productora: Rissy McGrath;Teasers: Jeramie Christian Sumaoang", "Marca: Art Basel, UBS;Tipo: Serie documental;Temática: Arte digital, IA, Autoría"], ["y", "R3B_ZS5dcnE", "A documentary by Zara Athleticz with Ben Huber", "start=1", "Documental de Zara Athleticz sobre esquí, con Ben Huber, Philipp Schwarz y Leo Kroitzsch.", "Dirección: Moritz Keller;Protagonistas: Ben Huber, Philipp Schwarz, Leo Kroitzsch", "Marca: Zara Athleticz;Tipo: Documental;Temática: Esquí, Ropa deportiva"], ["v", "1246673581", "EIBHLÍN ALBERT-DORAN // DOCUMENTARY", "", "Documental sobre la diseñadora Eibhlín Albert-Doran; las etiquetas citan a Guillem Cruells y Pol Garcia Sala.", "Etiquetas: Guillem Cruells, Pol Garcia Sala", "Marca: Eibhlín Albert-Doran;Tipo: Documental;Lugar: Irlanda"], ["v", "1175792561", "GIVENCHY – FW26", "", "Givenchy Winter 2026, de Sarah Burton, dirigida por Guillem Cruells.", "Dirección: Guillem Cruells;Dirección de arte: Eibhlín Albert-Doran;DOP: Herrera Martí;Estilismo: Camilla Nickerson;Casting: Jess Hallett;Peluquería: Guido Palau;Maquillaje: Lucia Pieroni;Manicura: Ama Quashie;Sombreros: Stephen Jones;Montaje: Bernat Grana;Color: Alberto Rodriguez;Música: Studio Frédéric Sanchez;1st AC: George Fromot;Producción: Magali Mgmt", "Marca: Givenchy;Tipo: Película de colección;Temática: Invierno 2026"], ["v", "1204211885", "AUDEMARS PIGUET – JUMPING HOUR", "", "Audemars Piguet presenta el Neo Frame Jumping Hour: inspirado en el pasado, construido para el presente. Es el director’s cut.", "Dirección: Guillem Cruells;DOP: Herrera Martí;Agencia: Matter of Fact;Dirección creativa: Nathanaël Este-Klein;Producción: Magali Mgmt;Montaje: Bernat Grana;Música y diseño de sonido: Thom Pringle;Color: Ignasi González;VFX: Artic Pospo;Diseño gráfico: Querida Sí;Laboratorio: Kafard Paris;Alquiler de cámara: Napalm Rentals", "Marca: Audemars Piguet;Tipo: Película de producto;Temática: Relojería, Proceso, Atelier"], ["y", "LpR247ju5Ec", "Intelligent Eyewear NYC Pop Up w/ Joaquin Phoenix", "", "Joaquin Phoenix asiste a la vista previa de Intelligent Eyewear de Gentle Monster en Nueva York.", "Protagonista: Joaquin Phoenix", "Marca: Gentle Monster;Tipo: Evento;Temática: Gafas inteligentes, Nueva York;Lugar: Nueva York"], ["y", "Xk02rrTHVgY", "Balmain Women’s Pre-Spring 2027 by Antonin Tron (2)", "", "Segunda pieza de la colección Pre-Spring 2027 de Balmain, de Antonin Tron.", "Dirección creativa: Antonin Tron;Fotografía: Stef Mitchell;Dirección de vídeo: Johan Leroux;Estilismo: Agata Belcen;Casting: Julia Lange", "Marca: Balmain;Tipo: Campaña;Temática: California, Pre-spring 2027"], ["y", "YSYmtaBuRu0", "Men’s Fall-Winter 2021: Behind the Scenes with Virgil Abloh – Part 2 | LOUIS VUITTON", "", "Parte 2 del detrás de las cámaras del desfile de hombre FW21 de Louis Vuitton: el proceso creativo y el monólogo interior de Virgil Abloh, desde la fabricación de looks clave en el taller hasta la dirección artística, el estilismo, las actuaciones musicales y la coreografía.", "Dirección creativa: Virgil Abloh", "Marca: Louis Vuitton;Tipo: Backstage;Temática: Proceso, Virgil Abloh, Desfile"]];
+var TOPIDS2 = {};
+TOP2.slice().reverse().forEach(function (m) { TOPIDS2[m[1]] = 1; DEFAULTS.unshift([m[0], m[1], m[2], m[3], m[4], m[5], m[6], undefined, ""]); });
 
 var KEY = "visionnaire.v1", mode = "direct", edit = false, V = [];
 
 function load() {
   try { var r = localStorage.getItem(KEY); if (r) { var a = JSON.parse(r); if (Array.isArray(a) && a.length) { a.forEach(function (v) { if (v) { var d = DEFAULTS.filter(function (x) { return x[1] === v[1]; })[0]; if (d) { if (v[4] == null) { v[4] = d[4]; v[5] = d[5]; } if (v[6] == null) { v[6] = d[6]; v[8] = d[8]; } if (v[7] == null && d[7]) { v[7] = d[7]; v[10] = d[10]; } } } }); try { if (!localStorage.getItem("visionnaire.m200")) { DEFAULTS.slice(50).forEach(function (d) { if (!a.some(function (v) { return v && v[1] === d[1]; })) a.push(d.slice()); }); localStorage.setItem("visionnaire.m200", "1"); localStorage.setItem(KEY, JSON.stringify(a)); } } catch (e2) {}
       try { if (!localStorage.getItem("visionnaire.mtop")) { var tadd = DEFAULTS.filter(function (d) { return TOPIDS[d[1]] && !a.some(function (v) { return v && v[1] === d[1]; }); }).map(function (d) { return d.slice(); }); a = tadd.concat(a); localStorage.setItem("visionnaire.mtop", "1"); localStorage.setItem(KEY, JSON.stringify(a)); } } catch (e3) {}
+      try { if (!localStorage.getItem("visionnaire.mtop2")) { var tadd2 = DEFAULTS.filter(function (d) { return TOPIDS2[d[1]] && !a.some(function (v) { return v && v[1] === d[1]; }); }).map(function (d) { return d.slice(); }); a = tadd2.concat(a); localStorage.setItem("visionnaire.mtop2", "1"); localStorage.setItem(KEY, JSON.stringify(a)); } } catch (e4) {}
       return a; } } } catch (e) {}
   return DEFAULTS.map(function (x) { return x.slice(); });
 }
@@ -645,8 +715,13 @@ function openBackup() {
 function posterEl(v) {
   var p = el("div", "poster"); p.setAttribute("role", "button"); p.tabIndex = 0; p.title = v[2];
   var img = el("img"); img.alt = ""; img.loading = "lazy"; img.referrerPolicy = "no-referrer";
-  img.src = v[0] === "y" ? "https://i.ytimg.com/vi/" + v[1] + "/hqdefault.jpg" : "https://vumbnail.com/" + v[1] + ".jpg";
-  img.addEventListener("error", function () { img.remove(); });
+  img.src = v[0] === "y" ? "https://i.ytimg.com/vi/" + v[1] + "/maxresdefault.jpg" : "https://vumbnail.com/" + v[1] + ".jpg";
+  img.addEventListener("error", function () { if (v[0] === "y" && img.src.indexOf("maxres") > -1) img.src = "https://i.ytimg.com/vi/" + v[1] + "/hqdefault.jpg"; else img.remove(); });
+  img.addEventListener("load", function () {
+    if (v[0] === "y" && img.src.indexOf("hqdefault") > -1) return;
+    var fr = p.parentNode;
+    if (fr && img.naturalWidth && img.naturalHeight) fr.style.aspectRatio = Math.max(0.5, Math.min(2.7, img.naturalWidth / img.naturalHeight)) + " / 1";
+  });
   p.appendChild(img);
   p.appendChild(el("span", "play"));
   var pill = el("div", "pill"), pav = el("span", "av"), ppt = el("span", "pt");
@@ -724,6 +799,14 @@ function heroBuild(hero) {
   });
   track.addEventListener("scroll", upd, { passive: true }); upd();
 }
+var GRO = null;
+function itemSpan(it) { var h = it.getBoundingClientRect().height; it.style.gridRowEnd = "span " + Math.max(1, Math.ceil((h + 2) / 2)); }
+function masonry(grid) {
+  if (GRO) GRO.disconnect();
+  var items = Array.prototype.slice.call(grid.children);
+  items.forEach(itemSpan);
+  if (window.ResizeObserver) { GRO = new ResizeObserver(function (es) { es.forEach(function (e) { itemSpan(e.target); }); }); items.forEach(function (it) { GRO.observe(it); }); }
+}
 function build() {
   var hero = document.getElementById("hero"), grid = document.getElementById("grid");
   hero.innerHTML = ""; grid.innerHTML = "";
@@ -757,6 +840,8 @@ function build() {
     add.appendChild(btn("+ Añadir hueco", function () { openEdit(V.length); }));
     grid.appendChild(add);
   }
+  masonry(grid);
+  if (VS.on) vsRender();
 }
 var bMode = document.getElementById("mode"), bEdit = document.getElementById("gest"), bBak = document.getElementById("bak");
 bMode.addEventListener("click", function () {
@@ -1493,12 +1578,12 @@ function byline(v) { var b = brandOf(v) || nameRow(v, /^(Dirección|Guion y dire
 function hueOf(v) { var h = 0, t = String(v[1]); for (var i = 0; i < t.length; i++) h = (h * 31 + t.charCodeAt(i)) % 360; return h; }
 function setAv(n, v) { var b = brandOf(v) || v[2]; n.textContent = (b.replace(/[^A-Za-zÀ-ÿ0-9]/g, "").charAt(0) || "V").toUpperCase(); n.style.background = "hsl(0,0%," + (22 + hueOf(v) % 5 * 6) + "%)"; }
 function capUse(n) { try { return window.claude && window.claude.use ? Promise.resolve(window.claude.use(n)).catch(function () { return null; }) : Promise.resolve(null); } catch (e) { return Promise.resolve(null); } }
-function setNav() { tvEl("nav-t").classList.toggle("on", tv.on); tvEl("nav-d").classList.toggle("on", !tv.on); }
+function setNav() { tvEl("nav-t").classList.toggle("on", tv.on); tvEl("nav-v").classList.toggle("on", !tv.on && VS.on); tvEl("nav-d").classList.toggle("on", !tv.on && !VS.on); }
 function closeMenus() { tvEl("menu-pop").classList.remove("open"); tvEl("profmenu").classList.remove("open"); }
 tvEl("menu").addEventListener("click", function () { var o = !tvEl("menu-pop").classList.contains("open"); closeMenus(); tvEl("menu-pop").classList.toggle("open", o); });
 tvEl("prof").addEventListener("click", function () { var o = !tvEl("profmenu").classList.contains("open"); closeMenus(); tvEl("profmenu").classList.toggle("open", o); });
 document.addEventListener("click", function (e) { if (!e.target.closest(".bar.menu, #menu, .pmenu, #prof")) closeMenus(); });
-tvEl("nav-d").addEventListener("click", function () { if (tv.on) tvClose(); window.scrollTo({ top: 0, behavior: "smooth" }); closeMenus(); });
+tvEl("nav-d").addEventListener("click", function () { if (tv.on) tvClose(); vsClose(); window.scrollTo({ top: 0, behavior: "smooth" }); closeMenus(); });
 tvEl("nav-t").addEventListener("click", function () { if (!tv.on) tvOpen(-1); closeMenus(); });
 tvEl("pm-fav").addEventListener("click", function () { closeMenus(); tvEl("favs").click(); });
 tvEl("pm-ged").addEventListener("click", function () { closeMenus(); tvEl("gest").click(); });
@@ -1520,7 +1605,7 @@ capUse("user").then(function (u) {
   }).catch(function () {});
 });
 
-var SR = { on: false, busy: false, sample: null, dict: null, rec: null, acc: "", fin: "", hist: [] };
+var SR = { on: false, busy: false, sample: null, dict: null, rec: null, acc: "", fin: "", hist: [], speak: true, conv: false, notes: "" };
 var STOP = { los: 1, las: 1, del: 1, con: 1, una: 1, que: 1, por: 1, para: 1, video: 1, videos: 1, quiero: 1, ver: 1, busca: 1, muestrame: 1, dame: 1 };
 function norm(t) { return String(t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); }
 function srAdd(role, text) { var m = el("div", "msg " + role); m.textContent = text; var c = tvEl("sr-chat"); c.appendChild(m); c.scrollTop = c.scrollHeight; return m; }
@@ -1536,6 +1621,7 @@ function srOpen() {
 }
 function srClose() {
   SR.on = false; tvEl("sr").classList.remove("on"); tvEl("sr").setAttribute("aria-hidden", "true");
+  try { speechSynthesis.cancel(); } catch (e) {} SR.conv = false; srOptsDraw(); srStatus("");
   try { if (SR.dict && SR.dict.active()) SR.dict.stop().catch(function () {}); if (SR.rec) SR.rec.stop(); } catch (e) {}
 }
 function srLocal(q) {
@@ -1572,25 +1658,66 @@ function srShow(out, node) {
   node.appendChild(act);
   tvEl("sr-chat").scrollTop = tvEl("sr-chat").scrollHeight;
 }
+function srStatus(t) { tvEl("sr-status").textContent = t || ""; }
+function srOptsDraw() {
+  tvEl("sr-speak").textContent = "Respuesta hablada: " + (SR.speak ? "sí" : "no"); tvEl("sr-speak").classList.toggle("on", SR.speak);
+  tvEl("sr-conv").textContent = "Conversación continua: " + (SR.conv ? "sí" : "no"); tvEl("sr-conv").classList.toggle("on", SR.conv);
+  tvEl("sr-nb").textContent = "Cuaderno NotebookLM" + (SR.notes ? " (" + SR.notes.length + " caracteres)" : "");
+}
+function plain(t) { return String(t || "").replace(/https?:\/\/\S+/g, "").replace(/[*_#`>]/g, "").replace(/\s+/g, " ").trim(); }
+function srSay(text, done) {
+  if (!SR.speak || !window.speechSynthesis || !text) { if (done) done(); return; }
+  try {
+    speechSynthesis.cancel();
+    var u = new SpeechSynthesisUtterance(plain(text)), lg = (navigator.language || "es-ES");
+    u.lang = lg;
+    var pick = (speechSynthesis.getVoices() || []).filter(function (v) { return v.lang && v.lang.toLowerCase().indexOf(lg.slice(0, 2).toLowerCase()) === 0; })[0];
+    if (pick) u.voice = pick;
+    u.onstart = function () { srStatus("Hablando…"); };
+    u.onend = u.onerror = function () { srStatus(""); if (done) done(); };
+    speechSynthesis.speak(u);
+  } catch (e) { if (done) done(); }
+}
+function srCtx(q) {
+  var out = [];
+  srLocal(q).ids.slice(0, 8).forEach(function (i) {
+    var v = V[i];
+    out.push("[" + i + "] " + v[2] + " | " + brandOf(v) + " | " + typeOf(v) + " | Temática: " + nameRow(v, /^Tem/).join(", ") + " | Lugar: " + nameRow(v, /^Lugar/).join(", ") + "\nResumen: " + (v[4] || "") + "\nCréditos: " + (v[5] || "") + (v[7] ? "\nArtículo: " + String(v[7]).slice(0, 700) : ""));
+  });
+  return out.join("\n\n") || "(ninguna coincidencia directa)";
+}
 async function srAsk(q) {
   q = (q || tvEl("sr-q").value || "").trim();
   if (!q || SR.busy) return;
-  tvEl("sr-q").value = ""; srAdd("u", q); SR.busy = true;
-  var node = srAdd("a", "Buscando…"), out = null;
+  try { speechSynthesis.cancel(); } catch (e) {}
+  tvEl("sr-q").value = ""; srAdd("u", q); SR.busy = true; srStatus("Pensando…");
+  var node = srAdd("a", "…"), out = null;
   if (SR.sample) {
     try {
       var cat = [];
       V.forEach(function (v, i) { if (v) cat.push(i + "|" + v[2] + "|" + brandOf(v) + "|" + typeOf(v) + "|" + nameRow(v, /^Tem/).join(",") + "|" + nameRow(v, /^(Dirección|Guion y dirección|Film)$/).join(",")); });
-      var prompt = "Eres el buscador de un archivo de vídeos de moda y cultura visual. Catálogo (índice|título|marca|tipo|temática|dirección):\n" + cat.join("\n") + "\n\n" + (SR.hist.length ? "Búsquedas anteriores: " + SR.hist.slice(-3).join(" / ") + "\n" : "") + "Petición del usuario: " + q + "\n\nResponde SOLO con JSON: {\"reply\":\"frase breve en español\",\"ids\":[hasta 12 índices del catálogo, del más al menos relevante]}. Si nada encaja, ids vacío y explícalo en reply.";
+      var prompt = "Eres el asistente de voz de Visionnaire, un archivo de vídeo de moda y cultura visual. Responde en español con frases cortas y naturales, pensadas para leerse en voz alta (máximo 60 palabras salvo que pidan más), sin listas ni markdown. Usa SOLO el catálogo, las fichas detalladas y las notas del cuaderno; si la respuesta no está en ellas, dilo con claridad y no inventes.\n\nCATÁLOGO (índice|título|marca|tipo|temática|dirección):\n" + cat.join("\n") + "\n\nFICHAS DETALLADAS MÁS RELEVANTES:\n" + srCtx(q) + (SR.notes ? "\n\nNOTAS DEL CUADERNO (NotebookLM, pegadas por el usuario):\n" + SR.notes.slice(0, 14000) : "") + "\n\n" + (SR.hist.length ? "Preguntas anteriores de la conversación: " + SR.hist.slice(-3).join(" / ") + "\n" : "") + "Pregunta del usuario: " + q + "\n\nResponde SOLO con JSON: {\"reply\":\"respuesta hablada\",\"ids\":[hasta 8 índices del catálogo que mejor ilustran la respuesta, del más al menos relevante; vacío si no aplica]}.";
       var r = await SR.sample.json(prompt, { modelTier: "quick" });
-      var ids = (r && r.ids ? r.ids : []).map(Number).filter(function (i, k, a) { return V[i] && a.indexOf(i) === k; }).slice(0, 12);
+      var ids = (r && r.ids ? r.ids : []).map(Number).filter(function (i, k, a) { return V[i] && a.indexOf(i) === k; }).slice(0, 8);
       out = { ids: ids, reply: String((r && r.reply) || "") };
     } catch (e) { out = null; }
   }
   if (!out) out = srLocal(q);
-  SR.hist.push(q); SR.busy = false;
+  SR.hist.push(q); SR.busy = false; srStatus("");
   srShow(out, node);
+  srSay(out.reply, function () { if (SR.conv && SR.on && !SR.busy) srMicToggle(); });
 }
+tvEl("sr-speak").addEventListener("click", function () { SR.speak = !SR.speak; if (!SR.speak) { try { speechSynthesis.cancel(); } catch (e) {} } srOptsDraw(); });
+tvEl("sr-conv").addEventListener("click", function () { SR.conv = !SR.conv; if (SR.conv) SR.speak = true; srOptsDraw(); if (SR.conv && !SR.busy) srMicToggle(); });
+tvEl("sr-nb").addEventListener("click", function () { var b = tvEl("sr-nbp"); b.hidden = !b.hidden; });
+tvEl("sr-nbs").addEventListener("click", function () {
+  SR.notes = tvEl("sr-nbt").value.trim();
+  try { localStorage.setItem("visionnaire.notes", SR.notes); } catch (e) {}
+  tvEl("sr-nbp").hidden = true; srOptsDraw();
+  srAdd("a", SR.notes ? "Notas del cuaderno guardadas (" + SR.notes.length + " caracteres). Las usaré al responderte." : "Notas del cuaderno borradas.");
+});
+try { SR.notes = localStorage.getItem("visionnaire.notes") || ""; } catch (e) {}
+tvEl("sr-nbt").value = SR.notes; srOptsDraw();
 tvEl("search").addEventListener("click", srOpen);
 tvEl("sr-x").addEventListener("click", srClose);
 tvEl("sr-go").addEventListener("click", function () { srAsk(); });
@@ -1615,7 +1742,7 @@ capUse("dictation").then(function (d) {
     if (e.state === "idle" && SR.acc) { var q = SR.acc; SR.acc = ""; tvEl("sr-q").value = ""; srAsk(q); }
   });
 });
-tvEl("sr-mic").addEventListener("click", function () {
+function srMicToggle() {
   if (SR.dict) {
     if (SR.dict.active()) SR.dict.stop().catch(function () {});
     else { SR.acc = ""; tvEl("sr-q").value = ""; SR.dict.start().catch(function (e) { srAdd("a", "No pude usar el micrófono (" + ((e && e.code) || "error") + "). Escribe tu búsqueda."); }); }
@@ -1629,7 +1756,116 @@ tvEl("sr-mic").addEventListener("click", function () {
   r.onend = function () { tvEl("sr-mic").classList.remove("rec"); SR.rec = null; if (SR.fin) { var q = SR.fin; SR.fin = ""; tvEl("sr-q").value = ""; srAsk(q); } };
   r.onerror = function (ev) { srAdd("a", "No pude usar el micrófono (" + ev.error + "). Escribe tu búsqueda."); };
   SR.rec = r; tvEl("sr-mic").classList.add("rec"); try { r.start(); } catch (x) {}
-});
+}
+tvEl("sr-mic").addEventListener("click", function () { try { speechSynthesis.cancel(); } catch (e) {} srMicToggle(); });
+
+var VS = { on: false, dept: "", fav: false };
+var VS_ROWS = [[8, 4], [3, 3, 3, 3], [4, 8], [6, 6], [3, 3, 6], [4, 4, 4], [7, 5], [3, 3, 3, 3], [5, 7], [6, 3, 3]];
+var VS_AR = { 3: "4 / 5", 4: "4 / 5", 5: "1 / 1", 6: "4 / 3", 7: "16 / 10", 8: "16 / 9" };
+function vsOpen() { VS.on = true; document.body.classList.add("vs-on"); closeMenus(); vsRender(); window.scrollTo(0, 0); setNav(); }
+function vsClose() { if (!VS.on) return; VS.on = false; document.body.classList.remove("vs-on"); setNav(); }
+function vsList() {
+  return V.map(function (v, i) { return v ? { v: v, i: i } : null; }).filter(function (x) { return x && (!VS.dept || deptOf(x.v).n === VS.dept) && (!VS.fav || isFav(x.v)); });
+}
+function vsInsta(list) {
+  var seen = {}, out = [];
+  list.forEach(function (x) {
+    rows(x.v[5]).forEach(function (r) {
+      r.n.forEach(function (n) { if (n.charAt(0) === "@" && n.length > 2 && !seen[n.toLowerCase()] && out.length < 12) { seen[n.toLowerCase()] = 1; out.push({ h: n, r: r.k, v: x.v }); } });
+    });
+  });
+  return out;
+}
+function vsMedia(v, ar) {
+  var m = el("div", "vm"); m.style.aspectRatio = ar; m.setAttribute("role", "button"); m.tabIndex = 0; m.title = v[2];
+  var img = el("img"); img.alt = ""; img.loading = "lazy"; img.referrerPolicy = "no-referrer";
+  img.src = v[0] === "y" ? "https://i.ytimg.com/vi/" + v[1] + "/maxresdefault.jpg" : "https://vumbnail.com/" + v[1] + ".jpg";
+  img.addEventListener("error", function () { if (v[0] === "y" && img.src.indexOf("maxres") > -1) img.src = "https://i.ytimg.com/vi/" + v[1] + "/hqdefault.jpg"; else img.remove(); });
+  m.appendChild(img); m.appendChild(el("span", "vp"));
+  m.addEventListener("click", function () { vsPlay(m, v, ar); });
+  m.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); vsPlay(m, v, ar); } });
+  return m;
+}
+function vsPlay(m, v, ar) {
+  if (EMB.frames) { window.open(watchUrl(v), "_blank", "noopener"); return; }
+  var f = el("iframe"); f.src = playSrc(v); f.title = v[2]; f.referrerPolicy = "strict-origin-when-cross-origin";
+  f.allow = "autoplay; fullscreen; picture-in-picture; encrypted-media"; f.allowFullscreen = true;
+  m.innerHTML = ""; m.classList.add("playing"); m.appendChild(f);
+  watchEnd(f, v, function () { m.replaceWith(vsMedia(v, ar)); });
+}
+function vsDir(v) { return nameRow(v, /^(Dirección|Guion y dirección|Film)$/)[0] || ""; }
+function vsDeck(v) {
+  var t = String(v[4] || "").trim();
+  if (!t || /^(Sin descripción|El post no|Post sin)/.test(t)) return "";
+  if (t.length > 150) t = t.slice(0, 150).replace(/\s+\S*$/, "") + "…";
+  return t;
+}
+function vsItem(x, span) {
+  var v = x.v, a = el("article", "vi s" + span);
+  a.appendChild(vsMedia(v, VS_AR[span]));
+  var t = el("div", "vt");
+  t.appendChild(el("span", "vl", deptOf(v).name + (isFav(v) ? " ★" : "")));
+  var h = el("h3", "", v[2]); h.addEventListener("click", function () { openPanel(x.i); });
+  t.appendChild(h);
+  var dk = span >= 5 ? vsDeck(v) : ""; if (dk) t.appendChild(el("p", "vdeck", dk));
+  var dr = vsDir(v), br = brandOf(v);
+  t.appendChild(el("p", "vmeta", (dr ? "Dir. " + dr : "") + (dr && br ? " · " : "") + br));
+  a.appendChild(t);
+  return a;
+}
+function vsInstaCol(list, span) {
+  var a = el("aside", "vi vig s" + span); a.appendChild(el("span", "vl", "Instagram"));
+  var ul = el("ul");
+  list.forEach(function (o) {
+    var li = el("li"), l = el("a", "", o.h);
+    l.href = "https://www.instagram.com/" + o.h.slice(1) + "/"; l.target = "_blank"; l.rel = "noopener";
+    li.appendChild(l); li.appendChild(document.createTextNode(" " + o.r + " · " + o.v[2])); ul.appendChild(li);
+  });
+  a.appendChild(ul);
+  return a;
+}
+function vsRows(grid, items, off, insta) {
+  var k = 0, r = 0;
+  while (k < items.length) {
+    var row = VS_ROWS[(r + off) % VS_ROWS.length]; r++;
+    for (var c = 0; c < row.length; c++) {
+      var slot = insta && insta.length && r === 1 && c === 1;
+      if (!slot && k >= items.length) break;
+      if (slot) grid.appendChild(vsInstaCol(insta, row[c])); else grid.appendChild(vsItem(items[k++], row[c]));
+    }
+  }
+}
+function vsHead(root, title, count, fn) {
+  var h = el("div", "vs-h"); h.appendChild(el("h2", "", title));
+  if (fn) { var b = el("button", "", "Ver todos (" + count + ")"); b.type = "button"; b.addEventListener("click", fn); h.appendChild(b); }
+  root.appendChild(h);
+}
+function vsRender() {
+  var root = tvEl("vs"); if (!root) return;
+  root.innerHTML = "";
+  var list = vsList(), bar = el("div", "vs-bar"), fl = el("div", "vs-filters");
+  function fb(label, on, fn) { var b = el("button", on ? "on" : "", label); b.type = "button"; b.addEventListener("click", fn); fl.appendChild(b); }
+  fb("Todo", !VS.dept && !VS.fav, function () { VS.dept = ""; VS.fav = false; vsRender(); window.scrollTo(0, 0); });
+  DEPTS.forEach(function (d) { fb(d[1], VS.dept === d[0], function () { VS.dept = d[0]; VS.fav = false; vsRender(); window.scrollTo(0, 0); }); });
+  fb("Favoritos", VS.fav, function () { VS.fav = true; VS.dept = ""; vsRender(); window.scrollTo(0, 0); });
+  bar.appendChild(fl); bar.appendChild(el("span", "vs-n", list.length + " vídeos"));
+  root.appendChild(bar);
+  if (!list.length) { root.appendChild(el("p", "vmeta", "Sin vídeos en esta selección.")); return; }
+  var insta = vsInsta(list), g = el("div", "vs-grid"); root.appendChild(g);
+  if (VS.dept || VS.fav) { vsRows(g, list, 0, insta); return; }
+  vsRows(g, list.slice(0, 1), 0, insta);
+  var rest = list.slice(1), latest = rest.slice(0, 3), used = {};
+  latest.forEach(function (x) { used[x.i] = 1; });
+  vsHead(root, "Latest", 0, null);
+  var g2 = el("div", "vs-grid"); root.appendChild(g2); vsRows(g2, latest, 5, null);
+  DEPTS.forEach(function (d, si) {
+    var items = rest.filter(function (x) { return !used[x.i] && deptOf(x.v).n === d[0]; });
+    if (!items.length) return;
+    vsHead(root, d[1], items.length, items.length > 8 ? function () { VS.dept = d[0]; vsRender(); window.scrollTo(0, 0); } : null);
+    var gs = el("div", "vs-grid"); root.appendChild(gs); vsRows(gs, items.slice(0, 8), si * 3, null);
+  });
+}
+tvEl("nav-v").addEventListener("click", function () { if (tv.on) tvClose(); vsOpen(); });
 document.getElementById("favs").addEventListener("click", function () {
   if (filter && filter.val === "★fav") filter = null; else filter = { label: "Favoritos", val: "★fav" };
   build(); if (filter) document.getElementById("fbar").scrollIntoView({ behavior: "smooth" });
